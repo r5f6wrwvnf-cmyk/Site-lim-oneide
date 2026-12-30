@@ -1,0 +1,21 @@
+TEST G&E — ORBIT / 2026
+
+Projeto criado do zero para o novo vídeo enviado.
+
+ABRIR
+1. Extraia o arquivo ZIP.
+2. Mantenha index.html e a pasta media juntos.
+3. Abra index.html em um navegador moderno.
+
+VÍDEO E SCROLL
+- O vídeo novo tem aproximadamente 2,33 segundos e 56 frames.
+- A primeira seção usa 780vh de altura no desktop e 620vh em telas menores para uma rolagem longa e deliberada.
+- O scroll controla os frames; não há autoplay nem controles nativos do vídeo.
+
+ÁUDIO
+- A faixa de áudio original foi extraída do novo MP4 e integrada separadamente.
+- O som inicia apenas após clique em Sound off, por restrições de autoplay dos navegadores.
+- Não há barra de volume nem controles nativos.
+
+OBSERVAÇÃO
+O catálogo é demonstrativo. Não há preços, estoque, checkout ou informações comerciais inventadas.
